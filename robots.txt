@@ -1,0 +1,5 @@
+# AstralCompany: todo el sitio es publico.
+User-agent: *
+Allow: /
+
+Sitemap: https://rakataxxd.github.io/sitemap.xml
